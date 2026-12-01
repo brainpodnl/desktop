@@ -67,7 +67,7 @@ uuid = { version = "1.16.0", features = ["v4"] }
 window-vibrancy = "0.8"
 
 [target."cfg(windows)".dependencies]
-zip = { version = "8.6.0", default-features = false, features = ["deflate"] }
+zip = { version = "9.8.2", default-features = false, features = ["deflate"] }
 
 [build-dependencies]
 protox = "0.7.1"
